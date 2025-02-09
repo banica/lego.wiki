@@ -8,7 +8,7 @@
 ## Versioning
 
 ### 0.0.1 - Initial Version
-- Dimensions: 3.8 x 1.8 x 1.0 cubic meters
+- Dimensions: **3.8 x 1.8 x 1.0 cubic meters at 1:10 scale.**
 - Just 3 types of bricks, all of them blue
 - **Big Blue Box**
 
